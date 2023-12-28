@@ -1,7 +1,4 @@
 Welcome to the Upjuyanolja_BE wiki!
-
-- Code Convention
-    
     ## 1. Controller
     
     ### ① Class
